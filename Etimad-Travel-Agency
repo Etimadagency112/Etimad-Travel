@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Etimad Travel Agency</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; color:#333; }
+
+/* HEADER */
+header {
+  background:#0b2545;
+  color:white;
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header h1 { font-size:24px; }
+
+nav a {
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero {
+  height:90vh;
+  background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  text-align:center;
+  color:white;
+}
+
+.hero h2 { font-size:50px; }
+.hero p { margin:15px 0; font-size:18px; }
+
+.btn {
+  background:#ff7b00;
+  padding:12px 30px;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* SECTION */
+.section {
+  padding:70px 40px;
+  text-align:center;
+}
+
+.cards {
+  display:flex;
+  gap:25px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+
+.card {
+  width:300px;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover { transform:translateY(-10px); }
+
+.card img {
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card h3 { margin:15px 0; }
+
+/* SERVICES */
+.services {
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.service-box {
+  width:250px;
+}
+
+/* FORM */
+.form-section {
+  background:#f4f4f4;
+  padding:60px 20px;
+}
+
+form {
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input, select {
+  padding:12px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+button {
+  background:#0b2545;
+  color:white;
+  padding:12px;
+  border:none;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer {
+  background:#0b2545;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Etimad Travel Agency</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Destinations</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Explore The World With Confidence</h2>
+  <p>Flights • Hotels • Umrah • Visa Services</p>
+  <button class="btn">Book Now</button>
+</section>
+
+<section class="section">
+  <h2>Top Destinations</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a">
+      <h3>Paris</h3>
+      <p>Romantic travel experience</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+      <h3>Dubai</h3>
+      <p>Luxury shopping & lifestyle</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <h3>Maldives</h3>
+      <p>Beautiful beach holidays</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Our Services</h2>
+
+  <div class="services">
+    <div class="service-box">
+      <h3>✈ Flight Booking</h3>
+      <p>Best deals on international flights</p>
+    </div>
+
+    <div class="service-box">
+      <h3>🕋 Umrah Packages</h3>
+      <p>Affordable and guided Umrah trips</p>
+    </div>
+
+    <div class="service-box">
+      <h3>🏨 Hotel Booking</h3>
+      <p>Comfortable stays worldwide</p>
+    </div>
+
+    <div class="service-box">
+      <h3>📄 Visa Services</h3>
+      <p>Fast and reliable visa processing</p>
+    </div>
+  </div>
+</section>
+
+<section class="form-section">
+  <h2>Book Your Trip</h2>
+
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="Phone Number" required>
+
+    <select>
+      <option>Select Service</option>
+      <option>Flight Booking</option>
+      <option>Umrah Package</option>
+      <option>Hotel Booking</option>
+      <option>Visa Service</option>
+    </select>
+
+    <input type="date">
+    <button type="submit">Submit Request</button>
+  </form>
+</section>
+
+<footer>
+  <p>📞 WhatsApp: +91 9277054954</p>
+  <p>© 2026 Etimad Travel Agency</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/919277054954" target="_blank">💬</a>
+
+</body>
+</html>
